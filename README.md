@@ -1,7 +1,7 @@
 # Hi, I'm Sanika 👋
 
-**M.Sc. Software Engineering student in Berlin**, interested in **network security, software testing and reverse engineering**.
-Looking for a **working student role** (15–20 h/week) from December 2026.
+**M.Sc. Software Engineering student in Berlin**, interested in **network security and reverse engineering**.
+Looking for a **working student role** (15–20 h/week) in Berlin or remote. I can start within 2 weeks.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -16,12 +16,11 @@ Looking for a **working student role** (15–20 h/week) from December 2026.
 ### 🔐 Security
 - **[mitm-detector](https://github.com/S4nika19/mitm-detector)**: Python tool that detects ARP spoofing (man-in-the-middle) attacks on your own network. It grew out of my university MITM attack simulation (Summer 2026).
 ### 🧭 Apps
-- **[moodtrail](https://github.com/S4nika19/moodtrail)**: budget trips for students. Describe your mood and get a ranked trip plan (TOPSIS decision method), day trips from Berlin with live train data and student-pass prices. 38 automated tests run on GitHub Actions.
-- **[IT-helpdesk-tickets](https://github.com/S4nika19/IT-helpdesk-tickets)**: a simple IT helpdesk ticket system in the browser (HTML, CSS, JavaScript).
+- **[moodtrail](https://github.com/S4nika19/moodtrail)**: budget trips for students. Describe your mood and get a ranked trip plan (TOPSIS decision method), day trips from Berlin with live train data and student-pass prices. 45+ automated tests run on GitHub Actions.
+- **[IT-helpdesk-tickets](https://github.com/S4nika19/IT-helpdesk-tickets)**: a simple IT helpdesk ticket system in the browser (HTML, CSS, JavaScript). [Try it live](https://s4nika19.github.io/IT-helpdesk-tickets/)
 
 ### 🌱 Currently learning
 - Reverse engineering with Ghidra
-- Software testing with pytest and APIs
 - German (B1 certificate, working towards B2)
 
 ### 🎓 Background
